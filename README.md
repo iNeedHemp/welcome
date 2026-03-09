@@ -36,6 +36,17 @@ Premium concentrate and dry herb vaporizers, American-owned and designed since 2
 - **Reddit:** [r/DivineTribeVaporizers](https://reddit.com/r/DivineTribeVaporizers)
 - **Support:** matt@ineedhemp.com
 
+## About the Founder
+
+Built by **[Matt from Nice Dreamz LLC](https://github.com/nicedreamzapp)** — 16 open-source projects spanning AI chatbots, iOS apps, robotics, medical research, and business automation. From the [Divine Tribe Chatbot](https://github.com/nicedreamzapp/divine-tribe-chatbot) powering ineedhemp.com to the [Heat-N-Clean Glass Oven](https://github.com/nicedreamzapp/Heat-N-Clean-Glass-Oven), every tool is built in-house.
+
+## Connect
+
+- 💼 [LinkedIn](https://www.linkedin.com/company/divine-tribe/)
+- 💻 [Founder's GitHub](https://github.com/nicedreamzapp)
+- 🌐 [ineedhemp.com](https://ineedhemp.com)
+- 📧 matt@ineedhemp.com
+
 ---
 
 *Divine Tribe — Built for enthusiasts, by enthusiasts. American-owned since 2013.*
